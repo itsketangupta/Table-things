@@ -40,6 +40,15 @@ the `BOM.csv` file contains the list of all 7 parts i did not mention the type o
 
 ---
 
+### Preview 
+
+<img width="1516" height="889" alt="{F1561681-A412-4D81-A52E-73F048213030}" src="https://github.com/user-attachments/assets/52a4904b-f765-453d-88cd-2bbe4d7db231" />
+<img width="1508" height="902" alt="{761C75FF-00D2-44DB-AB87-31B0884A1473}" src="https://github.com/user-attachments/assets/ea6e0831-3cb2-4539-8f45-d641506d6f16" />
+<img width="1468" height="892" alt="{3E69378F-52E6-4CA3-8A32-EE2FB69EF4D7}" src="https://github.com/user-attachments/assets/f4804cd3-2fdc-4976-9407-eb5932669d87" />
+<img width="1439" height="901" alt="{19667F19-BF08-4BFB-B289-CE7106442C18}" src="https://github.com/user-attachments/assets/77072e51-2c6b-4ef3-b11c-943e95f64765" />
+
+---
+
 ## 3D printing
 
 i made these designs for 3D printing, so if you have a 3D printer you can download the CAD file and try printing them yourself if you print them that's pretty cool i'd like to see how they turn out just dm me :D if u know mine slack id :D 
