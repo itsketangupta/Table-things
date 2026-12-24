@@ -4,9 +4,13 @@ A set of desk accessories modeled in Onshape.
 
 ## CAD previews
 
-![Complete Table-things assembly rendered from the supplied STEP model](images/table-set-cad-preview.png)
+![User-supplied Onshape demo screenshot; the Parts panel lists Parts 1 through 8](images/onshape-demo-screenshot.png)
 
-![Nine source bodies in Part 1 to Part 9 order](images/table-parts-contact-sheet.png)
+The demo screenshot lists **8 parts**, while the supplied `Part Studio 1.step` export in this repo contains **9 separate bodies**. The STEP export and the screenshot therefore show different body counts. The BOM and print files below follow the 9-body STEP export and include Part 9; check that Part 9 belongs to the intended demo revision before printing the complete set.
+
+![Nine separate bodies extracted from the supplied STEP export, in Part 1 to Part 9 order](images/table-parts-contact-sheet.png)
+
+![CAD render of Part 7, the seven-slot storage stand](images/table-set-cad-preview.png)
 
 The part labels below describe the exported shapes. Intended uses for Parts 2 to 5 and Parts 8 to 9 are geometric labels because the old README and BOM used conflicting counts and descriptions.
 
@@ -24,7 +28,7 @@ The part labels below describe the exported shapes. Intended uses for Parts 2 to
 | 8 | Round shallow plate | 1 |
 | 9 | Round plate with raised center | 1 |
 
-The supplied assembly STEP contains nine separate bodies. This repository previously included Part 1 through Part 8; `Part 9.step` was extracted from the attached assembly STEP and added here.
+The supplied `Part Studio 1.step` export contains nine separate bodies. This repository previously included Part 1 through Part 8; `Part 9.step` was extracted from that export and added here. The Part 9 body is not listed in the supplied 8-part demo screenshot.
 
 ## Print files
 
@@ -47,7 +51,9 @@ PLA price assumption checked 24 Dec 2026: INR 949/kg ([Aurum3D](https://www.auru
 - `print-parts/`: printable STL sections.
 - `images/`: model-derived preview images.
 
-## Original preview images
+## Original preview uploads
+
+These images were already linked in the repository README. Their match to the supplied 8-part demo screenshot has not been confirmed.
 
 <img width="1516" height="889" alt="{F1561681-A412-4D81-A52E-73F048213030}" src="https://github.com/user-attachments/assets/52a4904b-f765-453d-88cd-2bbe4d7db231" />
 <img width="1508" height="902" alt="{761C75FF-00D2-44DB-AB87-31B0884A1473}" src="https://github.com/user-attachments/assets/ea6e0831-3cb2-4539-8f45-d641506d6f16" />

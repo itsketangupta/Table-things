@@ -7,6 +7,6 @@
 6,Three-compartment round holder,Part 6.step,1,4,Part_06_section_Q1.stl; Part_06_section_Q2.stl; Part_06_section_Q3.stl; Part_06_section_Q4.stl,"PLA, 1.75 mm",FDM,965.0,75.53,915.76,1465.80,Four flush-cut sections; glue seams after printing.
 7,Seven-slot storage stand,Part 7.step,1,2,Part_07_section_A.stl; Part_07_section_B.stl,"PLA, 1.75 mm",FDM,901.0,63.91,855.04,1368.60,Two flush-cut sections; glue seam after printing.
 8,Round shallow plate,Part 8.step,1,1,Part_08.stl,"PLA, 1.75 mm",FDM,99.2,8.38,94.17,150.73,Geometry-based label.
-9,Round plate with raised center,Part 9.step,1,1,Part_09.stl,"PLA, 1.75 mm",FDM,47.1,4.20,44.74,71.61,Geometry-based label; STEP extracted from supplied nine-body assembly export.
+9,Round plate with raised center,Part 9.step,1,1,Part_09.stl,"PLA, 1.75 mm",FDM,47.1,4.20,44.74,71.61,Geometry-based label; present in the nine-body STEP export but not listed in the supplied eight-part demo screenshot.
 Assembly,Cyanoacrylate or epoxy adhesive,Off-the-shelf,As needed,0,,N/A,Assembly,0,0,,,Optional glue for cut seams; cost not included.
-TOTAL,Complete Table-things set,Parts 1-9.step,1,13,All files in print-parts/,"PLA, 1.75 mm",FDM,2505.9,190.86,2378.10,3806.46,Sequential print-time sum; material-only estimate.
+TOTAL,Complete Table-things set,Parts 1-9.step,1,13,All files in print-parts/,"PLA, 1.75 mm",FDM,2505.9,190.86,2378.10,3806.46,Sequential print-time sum for nine-body STEP export; material-only estimate; demo screenshot lists eight parts.
