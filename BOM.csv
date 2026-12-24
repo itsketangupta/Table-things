@@ -1,9 +1,12 @@
-﻿Part No.,Part Name,Quantity,Material,Manufacturing Method,Notes
-1,Drink coaster with integrated snack holder,1,Not specified,3D print intended,Dual-use coaster/snack holder; dimensions and material to be confirmed
-2,Rectangular lid for Part 1,1,Not specified,3D print intended,Sits on top of Part 1; fit/clearance to be checked
-3,Drink coaster,1,Not specified,3D print intended,Material and dimensions not specified
-4,Drink coaster,1,Not specified,3D print intended,Material and dimensions not specified
-5,Drink coaster,1,Not specified,3D print intended,Material and dimensions not specified
-6,Drink coaster,1,Not specified,3D print intended,Material and dimensions not specified
-7,Round snack holder with three compartments,1,Not specified,3D print intended,Three-compartment snack holder
-8,Storage stand with seven spaces,1,Not specified,3D print intended,Holds/stores Parts 1–7
+﻿Part No.,Description,Source CAD,Quantity,Print sections,Printable STL files,Material assumption,Process,Estimated filament (g),Estimated time (h),Material cost low (INR),Material cost high (INR),Notes
+1,Multi-use coaster/snack holder,Part 1.step,1,1,Part_01.stl,"PLA, 1.75 mm",FDM,124.5,10.40,118.20,189.19,
+2,Round shallow plate/insert,Part 2.step,1,1,Part_02.stl,"PLA, 1.75 mm",FDM,32.7,3.10,31.06,49.72,Geometry-based label; prior README called it rectangular.
+3,Rectangular plate/coaster,Part 3.step,1,1,Part_03.stl,"PLA, 1.75 mm",FDM,75.8,5.88,71.93,115.14,Geometry-based label.
+4,Round rimmed plate,Part 4.step,1,1,Part_04.stl,"PLA, 1.75 mm",FDM,112.9,8.17,107.14,171.50,Geometry-based label.
+5,Round ridged plate,Part 5.step,1,1,Part_05.stl,"PLA, 1.75 mm",FDM,147.6,11.30,140.06,224.18,Geometry-based label.
+6,Three-compartment round holder,Part 6.step,1,4,Part_06_section_Q1.stl; Part_06_section_Q2.stl; Part_06_section_Q3.stl; Part_06_section_Q4.stl,"PLA, 1.75 mm",FDM,965.0,75.53,915.76,1465.80,Four flush-cut sections; glue seams after printing.
+7,Seven-slot storage stand,Part 7.step,1,2,Part_07_section_A.stl; Part_07_section_B.stl,"PLA, 1.75 mm",FDM,901.0,63.91,855.04,1368.60,Two flush-cut sections; glue seam after printing.
+8,Round shallow plate,Part 8.step,1,1,Part_08.stl,"PLA, 1.75 mm",FDM,99.2,8.38,94.17,150.73,Geometry-based label.
+9,Round plate with raised center,Part 9.step,1,1,Part_09.stl,"PLA, 1.75 mm",FDM,47.1,4.20,44.74,71.61,Geometry-based label; STEP extracted from supplied nine-body assembly export.
+Assembly,Cyanoacrylate or epoxy adhesive,Off-the-shelf,As needed,0,,N/A,Assembly,0,0,,,Optional glue for cut seams; cost not included.
+TOTAL,Complete Table-things set,Parts 1-9.step,1,13,All files in print-parts/,"PLA, 1.75 mm",FDM,2505.9,190.86,2378.10,3806.46,Sequential print-time sum; material-only estimate.
